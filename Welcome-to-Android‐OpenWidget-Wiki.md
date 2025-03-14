@@ -5,13 +5,13 @@ Android-OpenWidget is an open-source project developed and maintained by the Kli
 With Android-OpenWidget, developers can quickly integrate pre-built widgets into their Android applications, reducing development time while maintaining flexibility and scalability. The project is fully open-source under the Apache License 2.0, making it free to use for both personal and commercial applications.
 
 
-🔹 Why Android-OpenWidget?
-🚀 Boost Development Speed – Pre-built UI components reduce coding efforts.
-🎨 Highly Customizable – Flexible customization options for different app styles.
-🔄 Modular & Extensible – Easily add, modify, or extend components.
-⚡ Optimized Performance – Lightweight and designed for smooth rendering.
-📡 Event & Data Binding Support – Seamless integration with Android’s modern architecture.
-🌍 Open-Source & Community-Driven – Contributions are welcome!
+- Why Android-OpenWidget?
+- Boost Development Speed – Pre-built UI components reduce coding efforts.
+- Highly Customizable – Flexible customization options for different app styles.
+- Modular & Extensible – Easily add, modify, or extend components.
+- Optimized Performance – Lightweight and designed for smooth rendering.
+- Event & Data Binding Support – Seamless integration with Android’s modern architecture.
+- Open-Source & Community-Driven – Contributions are welcome!
 
 
 
@@ -19,11 +19,11 @@ With Android-OpenWidget, developers can quickly integrate pre-built widgets into
 
 New to Android-OpenWidget? Follow these steps to integrate the library into your Android project:
 
-1️⃣ Installation: Learn how to install the library via Gradle/Maven.
-2️⃣ Components Overview: Explore the available UI widgets and their use cases.
-3️⃣ Usage Guide: Get started with sample code and API documentation.
-4️⃣ Customization: Modify and extend widgets to fit your needs.
-5️⃣ Contribution Guide: Join the community and contribute to the project.
+* Installation: Learn how to install the library via Gradle/Maven.
+* Components Overview: Explore the available UI widgets and their use cases.
+* Usage Guide: Get started with sample code and API documentation.
+* Customization: Modify and extend widgets to fit your needs.
+* Contribution Guide: Join the community and contribute to the project.
 
 👉 [Start Here: Installation & Setup](https://github.com/Klilala/Android-OpenWidget/wiki/Installation-&-Setup)
 
@@ -44,11 +44,11 @@ ToastX (Stylized toast notifications with animations)
 
 🔄 Contribute & Join the Community
 
-We welcome all developers to contribute to Android-OpenWidget! You can:
-✅ Submit bug reports or feature requests via [GitHub Issues](https://github.com/Klilala/Android-OpenWidget/issues).
-✅ Contribute code enhancements by following our [Contribution Guide](https://github.com/Klilala/Android-OpenWidget/wiki/Contribution-Guide).
-✅ Improve documentation to help other developers.
-✅ Engage with the community via [GitHub Discussions](https://github.com/Klilala/Android-OpenWidget/discussions).
+> We welcome all developers to contribute to Android-OpenWidget! You can:
+> Submit bug reports or feature requests via [GitHub Issues](https://github.com/Klilala/Android-OpenWidget/issues).
+> Contribute code enhancements by following our [Contribution Guide](https://github.com/Klilala/Android-OpenWidget/wiki/Contribution-Guide).
+> Improve documentation to help other developers.
+> Engage with the community via [GitHub Discussions](https://github.com/Klilala/Android-OpenWidget/discussions).
 
 
 
