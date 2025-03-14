@@ -43,11 +43,14 @@ ToastX (Stylized toast notifications with animations)
 
 
 🔄 Contribute & Join the Community
+We welcome all developers to contribute to Android-OpenWidget! You can:
 
-> We welcome all developers to contribute to Android-OpenWidget! You can:
 > Submit bug reports or feature requests via [GitHub Issues](https://github.com/Klilala/Android-OpenWidget/issues).
+
 > Contribute code enhancements by following our [Contribution Guide](https://github.com/Klilala/Android-OpenWidget/wiki/Contribution-Guide).
+
 > Improve documentation to help other developers.
+
 > Engage with the community via [GitHub Discussions](https://github.com/Klilala/Android-OpenWidget/discussions).
 
 
@@ -56,7 +59,11 @@ ToastX (Stylized toast notifications with animations)
 📩 Contact & Support
 
 For any inquiries or discussions:
+
 📢 GitHub Discussions: [Join the conversation](https://github.com/Klilala/Android-OpenWidget/discussions)
+
 🐞 Bug Reports & Issues: [Report here](https://github.com/Klilala/Android-OpenWidget/issues)
+
 📧 Email Support: developer@klilala-inc.com
+
 
